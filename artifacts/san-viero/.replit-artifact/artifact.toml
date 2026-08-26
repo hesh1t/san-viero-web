@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "San Viero"
+description = "Toko online piscok San Viero dengan tampilan minimalis pastel, katalog produk, keranjang belanja, dan pemesanan langsung melalui WhatsApp."
+version = "1.0.0"
+id = "artifacts/san-viero"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19904
+
+[services.development]
+run = "pnpm --filter @workspace/san-viero run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/san-viero", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/san-viero/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19904"
+BASE_PATH = "/"
