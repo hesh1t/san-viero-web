@@ -248,7 +248,7 @@ function Home() {
         <div className="sv-container sv-hero-grid">
           <div>
              <div className="sv-eyebrow">Stok camilan dari freezer kami</div>
-             <h1>Manisnya bikin <em>pulang.</em></h1>
+             <h1>Stok manis untuk <em>setiap momen.</em></h1>
              <p className="sv-hero-copy">Pisang coklat beku dengan pisang matang dan cokelat lumer, camilan praktis yang siap menemani kapan pun kamu mau.</p>
             <div className="sv-actions">
               <a className="sv-button sv-button-primary" href="#menu" data-testid="link-browse-menu">Pilih piscok <ArrowRight size={16} /></a>
